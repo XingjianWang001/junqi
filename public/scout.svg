@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 84">
+<defs>
+  <linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff3b8"/><stop offset="1" stop-color="#bb7b36"/></linearGradient>
+  <linearGradient id="b"><stop stop-color="#99642e"/><stop offset=".42" stop-color="#fbe4a0"/><stop offset="1" stop-color="#b5803d"/></linearGradient>
+  <g id="lens">
+    <path d="M30 22L34 8Q36 4 50 6L54 10V28" fill="url(#b)" stroke="#1c312f" stroke-width="2"/>
+    <path d="M10 52L25 18Q31 13 51 18L55 54" fill="url(#b)" stroke="#1c312f" stroke-width="2"/>
+    <path d="M21 30L25 21Q34 16 49 21L50 32Q35 24 21 30" fill="#35483f"/>
+    <circle cx="32" cy="55" r="24" fill="url(#g)" stroke="#1c312f" stroke-width="2"/>
+    <circle cx="32" cy="55" r="18.5" fill="#213b38"/><circle cx="32" cy="55" r="15" fill="#122623" stroke="#b58b49"/>
+    <path d="M20 59Q16 42 35 42L40 45Z" fill="#607c6c"/>
+    <path d="M23 51Q25 46 31 46" stroke="#fff0bd" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</defs>
+<path d="M47 20h26v30H47Z" fill="url(#g)"/>
+<use href="#lens"/><use href="#lens" transform="translate(120)scale(-1 1)"/>
+<circle cx="60" cy="46" r="10" fill="url(#g)" stroke="#263b30" stroke-width="2"/><circle cx="60" cy="46" r="5" fill="#324f41"/>
+</svg>
